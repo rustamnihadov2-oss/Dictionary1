@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Dictionary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1 data-en="English Dictionary" data-ru="Английский словарь">English Dictionary</h1>
+
+   <nav>
+    <a href="index.html" data-en="Home" data-ru="Главная">Home</a>
+    <a href="dictionary.html" data-en="Dictionary" data-ru="Словарь">Dictionary</a>
+    <a href="categories.html" data-en="Categories" data-ru="Категории">Categories</a>
+    <a href="history.html" data-en="History" data-ru="История">History</a>
+    <a href="about.html" data-en="About" data-ru="О проекте">About</a>
+</nav>
+
+    <div class="controls">
+    <button onclick="toggleLanguage()" class="lang-btn">RU / EN</button>
+    <button onclick="toggleTheme()" class="lang-btn">🌙</button>
+</div>
+</header>
+
+<main>
+
+    <section class="hero">
+        <h2 data-en="Learn English Words Easily" data-ru="Изучай английские слова легко">
+            Learn English Words Easily
+        </h2>
+
+        <p data-en="Modern online dictionary for students and beginners"
+           data-ru="Современный онлайн словарь для студентов и начинающих">
+            Modern online dictionary for students and beginners
+        </p>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search a word...">
+            <button onclick="searchWord()" data-en="Search" data-ru="Поиск">Search</button>
+        </div>
+
+        <div id="result"></div>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

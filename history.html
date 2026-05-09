@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Search History</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="controls">
+        <button onclick="toggleLanguage()" class="lang-btn">RU / EN</button>
+        <button onclick="toggleTheme()" class="lang-btn">🌙</button>
+    </div>
+
+    <h1 data-en="Search History" data-ru="История поиска">Search History</h1>
+
+   <nav>
+    <a href="index.html" data-en="Home" data-ru="Главная">Home</a>
+    <a href="dictionary.html" data-en="Dictionary" data-ru="Словарь">Dictionary</a>
+    <a href="categories.html" data-en="Categories" data-ru="Категории">Categories</a>
+    <a href="history.html" data-en="History" data-ru="История">History</a>
+    <a href="about.html" data-en="About" data-ru="О проекте">About</a>
+</nav>
+</header>
+
+<main>
+    <h2 data-en="Recently searched words" data-ru="Недавние поиски">
+        Recently searched words
+    </h2>
+
+    <div id="historyList"></div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
